@@ -1,11 +1,11 @@
 body{
     background: linear-gradient(to right, 
-    black, 
-    rgb(27, 0, 8), 
-    rgb(60, 0, 18), 
-    rgb(100, 0, 25));
+    rgb(255, 255, 255), 
+    rgb(255, 231, 238), 
+    rgb(255, 207, 221), 
+    rgb(255, 173, 194));
 
-    color: rgb(185, 0, 30);
+    color: rgb(194, 127, 138);
 
     font-size:30px;
 
@@ -14,13 +14,13 @@ body{
 
 a{
     text-decoration:none;
-    color: rgb(185, 0, 20);
+    color: rgb(194, 127, 138);
     font: size 20px;
 
 }
 
 a:hover{
-    background-color: rgb(49, 49, 49);
+    background-color: white;
     padding: 4px 0px;
     border-radius: 10000px;
 
@@ -30,27 +30,27 @@ a:hover{
 .mapa iframe{
     width: 300px;
     height: 300px;
-    border: solid 3px rgb(185, 0, 30);
+    border: solid 3px rgb(255, 255, 255);
     border-radius: 60px;
 }
 
 .video iframe{
         width: 300px;
         height: 300px;
-        border: solid 3px rgb(185, 0, 30);
+        border: solid 3px rgb(255, 255, 255);
         border-radius: 20px;
 }
 
 .foto1 img{
     width: 300px;
     height: 300px;
-    border: solid 2px rgb(185, 0, 30);
+    border: solid 2px rgb(255, 255, 255);
     border-radius: 10px;
 }
 
 .foto2 img{
     width: 300;
     height: 300;
-    border: solid 2px rgb(185, 0, 30);
+    border: solid 2px rgb(255, 255, 255);
     border-radius: 10px;
 }
